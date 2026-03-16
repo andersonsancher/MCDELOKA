@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>min-content</title>
+    <style type="text/css">
+        #um{
+            width: 400px;
+            height: 100px;
+            background-color: #060;
+        }
+
+        p.maxGreen{
+            background: lightgreen;
+            width: intrinsic;
+            width: -moz-max-content;
+            width: -webkit-max-content;
+         }
+        p.minBlue{
+            background: lightblue;
+            width: -moz-min-content;
+            width: -webkit-min-content;
+        }
+    </style>
+</head>
+<body>
+        <div id="um">
+            <p class="minBlue">Ser ou não ser... eis a questão!!!</p>
+        </div>
+    
+</body>
+</html>
